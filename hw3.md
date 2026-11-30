@@ -52,6 +52,7 @@ flowchart LR
     UC3 -.->|"<<include>>"| UC1
     UC4 -.->|"<<include>>"| UC1
     UC5 -.->|"<<include>>"| UC1
+```
 ### 2.2 使用案例規格說明
 
 #### UC-01：帳號登入與維持狀態
